@@ -1,0 +1,427 @@
+{
+  "description": "MASTG v2 static-analysis test cases added to the mobile-security skill in the 2026-12 upgrade. Sourced from OWASP_MASTG_v2_Manual_Test_Guide.html. 60 tests not previously covered by the skill's scanners/mappers.",
+  "generated_from": "OWASP_MASTG_v2_Manual_Test_Guide.html",
+  "count": 60,
+  "tests": [
+    {
+      "id": "MASTG-TEST-0205",
+      "title": "Non-random Sources Usage",
+      "masvs": "MASVS-CRYPTO-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0206",
+      "title": "Undeclared PII in Network Traffic Capture",
+      "masvs": "MASVS-PRIVACY-1",
+      "platform": "Android",
+      "type": "Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0208",
+      "title": "Insufficient Key Sizes",
+      "masvs": "MASVS-CRYPTO-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0209",
+      "title": "Insufficient Key Sizes",
+      "masvs": "MASVS-CRYPTO-1",
+      "platform": "iOS",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0220",
+      "title": "Usage of Outdated Code Signature Format",
+      "masvs": "MASVS-RESILIENCE-1",
+      "platform": "iOS",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0224",
+      "title": "Usage of Insecure APK Signature Version",
+      "masvs": "MASVS-RESILIENCE-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0225",
+      "title": "Usage of Insecure APK Signature Key Size",
+      "masvs": "MASVS-RESILIENCE-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0227",
+      "title": "Debugging Enabled for WebViews",
+      "masvs": "MASVS-RESILIENCE-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0230",
+      "title": "Automatic Reference Counting (ARC) not enabled",
+      "masvs": "MASVS-CODE-1",
+      "platform": "iOS",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0234",
+      "title": "Missing Implementation of Server Hostname Verification with SSLSockets",
+      "masvs": "MASVS-NETWORK-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0245",
+      "title": "References to Platform Version APIs",
+      "masvs": "MASVS-CODE-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0251",
+      "title": "Runtime Use of Content Provider Access APIs in WebViews",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "Android",
+      "type": "Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0258",
+      "title": "References to Keyboard Caching Attributes in UI Elements",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0263",
+      "title": "Logging of StrictMode Violations",
+      "masvs": "MASVS-RESILIENCE-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0264",
+      "title": "Runtime Use of StrictMode APIs",
+      "masvs": "MASVS-RESILIENCE-1",
+      "platform": "Android",
+      "type": "Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0265",
+      "title": "References to StrictMode APIs",
+      "masvs": "MASVS-RESILIENCE-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0272",
+      "title": "Identify Dependencies with Known Vulnerabilities in the Android Project",
+      "masvs": "MASVS-CODE-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0273",
+      "title": "Identify Dependencies with Known Vulnerabilities by Scanning Dependency Managers Artifacts",
+      "masvs": "MASVS-CODE-1",
+      "platform": "iOS",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0274",
+      "title": "Dependencies with Known Vulnerabilities in the App&#x27;s SBOM",
+      "masvs": "MASVS-CODE-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0275",
+      "title": "Dependencies with Known Vulnerabilities in the App&#x27;s SBOM",
+      "masvs": "MASVS-CODE-1",
+      "platform": "iOS",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0276",
+      "title": "Use of the iOS General Pasteboard",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "iOS",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0277",
+      "title": "Sensitive Data in the iOS General Pasteboard at Runtime",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "iOS",
+      "type": "Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0278",
+      "title": "Pasteboard Contents Not Cleared After Use",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "iOS",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0279",
+      "title": "Pasteboard Contents Not Expiring",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "iOS",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0283",
+      "title": "Incorrect Implementation of Server Hostname Verification",
+      "masvs": "MASVS-NETWORK-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0284",
+      "title": "Incorrect SSL Error Handling in WebViews",
+      "masvs": "MASVS-NETWORK-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0289",
+      "title": "Runtime Verification of Sensitive Content Exposure in Screenshots During App Backgrounding",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "Android",
+      "type": "Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0290",
+      "title": "Runtime Verification of Sensitive Content Exposure in Screenshots During App Backgrounding",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "iOS",
+      "type": "Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0291",
+      "title": "References to Screen Capturing Prevention APIs",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0295",
+      "title": "GMS Security Provider Not Updated",
+      "masvs": "MASVS-NETWORK-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0307",
+      "title": "References to Asymmetric Key Pairs Used For Multiple Purposes",
+      "masvs": "MASVS-CRYPTO-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0308",
+      "title": "Runtime Use of Asymmetric Key Pairs Used For Multiple Purposes",
+      "masvs": "MASVS-CRYPTO-1",
+      "platform": "Android",
+      "type": "Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0313",
+      "title": "References to APIs for Preventing Keyboard Caching of Text Fields",
+      "masvs": "MASVS-STORAGE-1",
+      "platform": "iOS",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0314",
+      "title": "Runtime Monitoring of Text Fields Eligible for Keyboard Caching",
+      "masvs": "MASVS-STORAGE-1",
+      "platform": "iOS",
+      "type": "Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0315",
+      "title": "Sensitive Data Exposed via Notifications",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0319",
+      "title": "Runtime Use of SDK APIs Known to Handle Sensitive User Data",
+      "masvs": "MASVS-PRIVACY-1",
+      "platform": "Android",
+      "type": "Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0320",
+      "title": "WebViews Not Cleaning Up Sensitive Data",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0329",
+      "title": "References to APIs Enforcing Authentication without Explicit User Action",
+      "masvs": "MASVS-AUTH-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0332",
+      "title": "Attacker-Controlled URI in WebViews",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "iOS",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0333",
+      "title": "Overly Broad File Read Access in WebViews",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "iOS",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0337",
+      "title": "References to Object Deserialization of Untrusted Data",
+      "masvs": "MASVS-CODE-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0343",
+      "title": "URLSession TLS Protocol Configuration",
+      "masvs": "MASVS-NETWORK-1",
+      "platform": "iOS",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0356",
+      "title": "Runtime Verification of Unauthorized Database Access through Content Providers",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "Android",
+      "type": "Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0357",
+      "title": "References to Oversharing of File-Based Content Providers",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0372",
+      "title": "Implicit Intents Used for Internal App Communication",
+      "masvs": "MASVS-CODE-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0374",
+      "title": "References to Implicit Intents Carrying Sensitive Extras",
+      "masvs": "MASVS-CODE-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0375",
+      "title": "Missing Validation of Data Returned from Implicit Intents",
+      "masvs": "MASVS-CODE-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0381",
+      "title": "References to Insecure PendingIntent Creation",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0382",
+      "title": "Runtime Use of Enforced Updating APIs",
+      "masvs": "MASVS-CODE-1",
+      "platform": "Android",
+      "type": "Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0383",
+      "title": "References to Enforced Updating APIs",
+      "masvs": "MASVS-CODE-1",
+      "platform": "iOS",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0385",
+      "title": "Missing Certificate Pinning in ATS",
+      "masvs": "MASVS-NETWORK-1",
+      "platform": "iOS",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0386",
+      "title": "References to Object Deserialization of Untrusted Data",
+      "masvs": "MASVS-CODE-1",
+      "platform": "iOS",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0389",
+      "title": "References to the App-Wide Restriction of Custom Keyboards",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "iOS",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0390",
+      "title": "Full Access Requested by a Custom Keyboard Extension",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "iOS",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0392",
+      "title": "References to Enforced Updating APIs",
+      "masvs": "MASVS-CODE-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0393",
+      "title": "Use of Unverified App Links",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "Android",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0395",
+      "title": "Missing Input Validation in Universal Link Handlers",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "iOS",
+      "type": "Static/Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0399",
+      "title": "SafeBrowsing Disabled",
+      "masvs": "MASVS-CODE-1",
+      "platform": "Android",
+      "type": "Static"
+    },
+    {
+      "id": "MASTG-TEST-0400",
+      "title": "Runtime Use of WebViewClient URL Loading Handlers",
+      "masvs": "MASVS-CODE-1",
+      "platform": "Android",
+      "type": "Dynamic"
+    },
+    {
+      "id": "MASTG-TEST-0404",
+      "title": "Runtime Verification of Accessibility Data Sensitivity",
+      "masvs": "MASVS-PLATFORM-1",
+      "platform": "Android",
+      "type": "Dynamic"
+    }
+  ]
+}

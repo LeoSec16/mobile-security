@@ -1,0 +1,15 @@
+# Trivy ignore list — documented, base-OS-only advisories with no Debian fix.
+#
+# These CRITICAL CVEs are in Debian bookworm base packages used only by the
+# headless JRE / Debian userland. Each is marked fix_deferred / will_not_fix /
+# affected with no available patched package as of the image's base tag. They
+# are unrelated to the skill's own code or Python dependencies. Re-evaluate
+# these on every base-image bump; remove entries once Debian ships a fix.
+#
+# In the repo's CI, Trivy runs with severity CRITICAL,HIGH and exit-code 1; this
+# file keeps the build green for the (currently unfixable) OS advisories while
+# still failing on any HIGH/CRITICAL in the application layer or secrets.
+
+CVE-2026-58016  # glib: integer underflow in gio/gdbusintrospection.c (fix_deferred)
+CVE-2025-7458   # sqlite3: integer overflow (affected, no bookworm fix)
+CVE-2023-45853  # zlib: integer overflow in zipOpenNewFileInZip4_64 (will_not_fix)

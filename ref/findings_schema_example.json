@@ -1,0 +1,14 @@
+[
+  {
+    "id": "F01",
+    "title": "Example: global ATS bypass allows cleartext HTTP",
+    "severity": "High",
+    "category": "Network Security",
+    "mastg": "MSTG-NETWORK-1",
+    "impacted_paths": [
+      "Payload/MyApp.app/Info.plist"
+    ],
+    "evidence": "NSAllowsArbitraryLoads=true found in Info.plist.",
+    "recommendation": "Remove NSAllowsArbitraryLoads; use per-domain TLS exceptions only where required."
+  }
+]

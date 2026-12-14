@@ -1,0 +1,13 @@
+{
+  "name": "mobile-security-frida-agent",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Compiled Frida agent for the mobile-security standalone Android dynamic analyzer. The analyzer prepends the Frida CLI's bundled Java bridge so Java-level hooks work when injecting via the Python API in Frida 17+.",
+  "scripts": {
+    "build": "python build_agent.py"
+  },
+  "devDependencies": {
+    "@types/frida-gum": "^19.12.0",
+    "typescript": "^5.5.0"
+  }
+}

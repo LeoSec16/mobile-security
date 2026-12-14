@@ -1,0 +1,32 @@
+# Extends the default gitleaks ruleset. The only additions are narrow
+# allowlists for synthetic, obviously-fake credential strings used in
+# documentation examples and unit-test fixtures. Real secrets are still
+# detected everywhere else.
+[extend]
+useDefault = true
+
+[[rules]]
+id = "synthetic-ai-za-doc-example"
+description = "Synthetic AIza-prefixed placeholder keys used in docs/tests"
+regex = '''AIzaSy[X-ZA-C]{33,37}'''
+
+[allowlist]
+description = "Intentional synthetic placeholders (documentation + unit tests)"
+regexes = [
+  # All-same-letter AIza placeholders used in the verification walkthrough
+  '''AIzaSy[X]{33,37}''',
+  '''AIzaSy[Y]{33,37}''',
+  '''AIzaSy[Z]{33,37}''',
+  '''AIzaSy[A]{33,37}''',
+  '''AIzaSy[B]{33,37}''',
+  '''AIzaSy[C]{33,37}''',
+  # All-zero / repeating-hex fixtures used in unit tests and POC defaults
+  '''0{32}''',
+  '''abcdef0123456789abcdef0123456789''',
+  '''f{32}''',
+  '''0123456789abcdef0123456789abcdef''',
+]
+paths = [
+  # Unit-test fixtures with synthetic values only
+  '''tools/test_mobile_tools\.py''',
+]

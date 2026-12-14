@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# Virtual environments
+venv/
+.env/
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Temporary / output files generated during local runs
+tmp/
+temp/
+*.tmp
+*.log
+
+# Editor / merge backups
+*.bak
+*.orig
+
+# Frida agent: agent/_agent.js and agent/bridge.js are committed prebuilt
+# runtime bundles so the agent works from a clone without a build step.
+# agent/node_modules/ is only needed to REBUILD the agent via `python build_agent.py`.
+agent/node_modules/
+
+# Report artifacts (keep sample templates, ignore generated deliverables)
+*.xlsx
+*.pdf
+*.csv
+*.md.tmp
+
+# Secrets / credentials
+*.key
+*.pem
+*.p12
+*.mobileprovision
+
+# Audit trail for the sanitization gate (NOT published)
+SANITIZATION_REPORT.md
+
+# Vendored Docker build fallback artifacts (large binaries — normally fetched
+# from GitHub at build time; commit them only for offline builds)
+docker-tools/*.jar
+docker-tools/*.zip

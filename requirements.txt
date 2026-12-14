@@ -1,0 +1,19 @@
+# Python dependencies for the mobile-security skill.
+# Install with:
+#     python -m pip install -r requirements.txt
+
+# Core HTTP client used by MobSF and Beetle automation scripts
+requests>=2.28.0
+
+# Excel (.xlsx) generation and manipulation
+openpyxl>=3.1.0
+
+# PDF report generation
+fpdf2>=2.8.0
+
+# Android attack-surface analyzer (drozer 3.x)
+drozer>=3.1.0
+
+# Optional: only needed for the standalone Android dynamic analyzer
+# frida>=16.0.0
+# frida-tools>=12.0.0

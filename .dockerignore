@@ -1,0 +1,17 @@
+.git
+.gitignore
+.gitleaks.toml
+.github
+**/__pycache__/
+**/*.pyc
+tmp/
+**/tmp/
+agent/node_modules/
+*.log
+SANITIZATION_REPORT.md
+.env
+**/.env
+**/*.apk
+**/*.ipa
+**/*.xlsx
+**/*.pdf
